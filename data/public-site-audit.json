@@ -1,0 +1,296 @@
+{
+  "site": "https://asiricompany.ir",
+  "collected_at_utc": "2026-12-07T08:57:54.244421+00:00",
+  "source": "public website only",
+  "note": "Contains public URLs and metadata only; no private WordPress data or source code.",
+  "sitemaps": [
+    "https://asiricompany.ir/wp-sitemap.xml"
+  ],
+  "pages": [
+    "https://asiricompany.ir/wp-sitemap-posts-post-1.xml",
+    "https://asiricompany.ir/wp-sitemap-posts-page-1.xml",
+    "https://asiricompany.ir/wp-sitemap-posts-product-1.xml",
+    "https://asiricompany.ir/wp-sitemap-taxonomies-category-1.xml",
+    "https://asiricompany.ir/wp-sitemap-taxonomies-product_brand-1.xml",
+    "https://asiricompany.ir/wp-sitemap-taxonomies-product_cat-1.xml",
+    "https://asiricompany.ir/wp-sitemap-users-1.xml",
+    {
+      "title": "login",
+      "url": "https://asiricompany.ir/login/",
+      "slug": "login",
+      "date": "2026-11-29T16:39:35"
+    },
+    {
+      "title": "تماس با ما",
+      "url": "https://asiricompany.ir/cantectus/",
+      "slug": "cantectus",
+      "date": "2026-11-16T10:50:20"
+    },
+    {
+      "title": "حساب کاربری من",
+      "url": "https://asiricompany.ir/my-account/",
+      "slug": "my-account",
+      "date": "2026-10-25T14:40:25"
+    },
+    {
+      "title": "پرداخت",
+      "url": "https://asiricompany.ir/checkout/",
+      "slug": "checkout",
+      "date": "2026-10-25T14:40:25"
+    },
+    {
+      "title": "سبد خرید",
+      "url": "https://asiricompany.ir/cart/",
+      "slug": "cart",
+      "date": "2026-10-25T14:40:25"
+    },
+    {
+      "title": "فروشگاه",
+      "url": "https://asiricompany.ir/shop/",
+      "slug": "shop",
+      "date": "2026-10-25T14:40:25"
+    },
+    {
+      "title": "صفحه نخست",
+      "url": "https://asiricompany.ir/",
+      "slug": "%d8%b5%d9%81%d8%ad%d9%87-%d9%86%d8%ae%d8%b3%d8%aa",
+      "date": "2026-10-25T11:45:29"
+    },
+    {
+      "title": "درباره ما",
+      "url": "https://asiricompany.ir/abut-us/",
+      "slug": "abut-us",
+      "date": "2026-10-25T11:45:07"
+    },
+    {
+      "title": "سوالات متدوال",
+      "url": "https://asiricompany.ir/%d8%b3%d9%88%d8%a7%d9%84%d8%a7%d8%aa-%d9%85%d8%aa%d8%af%d9%88%d8%a7%d9%84/",
+      "slug": "%d8%b3%d9%88%d8%a7%d9%84%d8%a7%d8%aa-%d9%85%d8%aa%d8%af%d9%88%d8%a7%d9%84",
+      "date": "2026-10-25T11:45:04"
+    },
+    {
+      "title": "درباره ما",
+      "url": "https://asiricompany.ir/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7/",
+      "slug": "%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7",
+      "date": "2026-10-24T14:17:32"
+    },
+    {
+      "title": "برگه نمونه",
+      "url": "https://asiricompany.ir/برگه-نمونه/",
+      "slug": "برگه-نمونه",
+      "date": "2026-10-24T10:02:39"
+    }
+  ],
+  "products": [
+    {
+      "title": "فانل بمبر مدل DR5345B",
+      "url": "https://asiricompany.ir/product/%d9%82%d8%b7%d8%b9%d9%87-%db%8c%d8%af%da%a9%db%8c-%d8%af%db%8c%d8%b3%d9%be%d9%86%d8%b3%d8%b1-%d8%aa%d8%b1%d9%88/",
+      "slug": "%d9%82%d8%b7%d8%b9%d9%87-%db%8c%d8%af%da%a9%db%8c-%d8%af%db%8c%d8%b3%d9%be%d9%86%d8%b3%d8%b1-%d8%aa%d8%b1%d9%88",
+      "date": "2026-12-02T19:05:22"
+    },
+    {
+      "title": "آسیاب قهوه فروشگاهی Compak مدل R120",
+      "url": "https://asiricompany.ir/product/%d9%85%d8%a7%da%af-%d9%87%d9%85%d8%b2%d9%86-%d9%85%d8%ba%d9%86%d8%a7%d8%b7%db%8c%d8%b3%db%8c-%d9%84%d9%be%d8%b1%d8%b3%d9%88-%d9%85%d8%af%d9%84-lpcffm0018/",
+      "slug": "%d9%85%d8%a7%da%af-%d9%87%d9%85%d8%b2%d9%86-%d9%85%d8%ba%d9%86%d8%a7%d8%b7%db%8c%d8%b3%db%8c-%d9%84%d9%be%d8%b1%d8%b3%d9%88-%d9%85%d8%af%d9%84-lpcffm0018",
+      "date": "2026-12-02T19:05:22"
+    },
+    {
+      "title": "شیر داغ کن براس مدل SCRIOCCO",
+      "url": "https://asiricompany.ir/product/%d9%85%d9%88%da%a9%d8%a7%d9%be%d8%a7%d8%aa-%da%a9%d8%a7%d9%81%d9%87-%d9%88%d8%b1%d9%86%d8%a7%d9%86%d9%88-%d9%85%d8%af%d9%84-1882/",
+      "slug": "%d9%85%d9%88%da%a9%d8%a7%d9%be%d8%a7%d8%aa-%da%a9%d8%a7%d9%81%d9%87-%d9%88%d8%b1%d9%86%d8%a7%d9%86%d9%88-%d9%85%d8%af%d9%84-1882",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "ست بار سرد موتا پاریس ۸ تکه",
+      "url": "https://asiricompany.ir/product/%d8%b3%d8%aa-%d8%a8%d8%a7%d8%b1-%d8%b3%d8%b1%d8%af-%d9%85%d9%88%d8%aa%d8%a7-%d9%be%d8%a7%d8%b1%db%8c%d8%b3-%db%b8-%d8%aa%da%a9%d9%87/",
+      "slug": "%d8%b3%d8%aa-%d8%a8%d8%a7%d8%b1-%d8%b3%d8%b1%d8%af-%d9%85%d9%88%d8%aa%d8%a7-%d9%be%d8%a7%d8%b1%db%8c%d8%b3-%db%b8-%d8%aa%da%a9%d9%87",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "یخساز صنعتی ITV ظرفیت ۶۰ کیلوگرم",
+      "url": "https://asiricompany.ir/product/%db%8c%d8%ae%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-itv-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%db%b6%db%b0-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "slug": "%db%8c%d8%ae%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-itv-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%db%b6%db%b0-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "اسپرسوساز مینی مسافرتی شارژی",
+      "url": "https://asiricompany.ir/product/%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%d9%85%db%8c%d9%86%db%8c-%d9%85%d8%b3%d8%a7%d9%81%d8%b1%d8%aa%db%8c-%d8%b4%d8%a7%d8%b1%da%98%db%8c/",
+      "slug": "%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%d9%85%db%8c%d9%86%db%8c-%d9%85%d8%b3%d8%a7%d9%81%d8%b1%d8%aa%db%8c-%d8%b4%d8%a7%d8%b1%da%98%db%8c",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "مینی پرسو تریم مدل HS-8201",
+      "url": "https://asiricompany.ir/product/%d9%85%db%8c%d9%86%db%8c-%d9%be%d8%b1%d8%b3%d9%88-%d8%aa%d8%b1%db%8c%d9%85-%d9%85%d8%af%d9%84-hs-8201/",
+      "slug": "%d9%85%db%8c%d9%86%db%8c-%d9%be%d8%b1%d8%b3%d9%88-%d8%aa%d8%b1%db%8c%d9%85-%d9%85%d8%af%d9%84-hs-8201",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "قهوه ساز موکاماستر مدل KBG Select",
+      "url": "https://asiricompany.ir/product/%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d9%85%d9%88%da%a9%d8%a7%d9%85%d8%a7%d8%b3%d8%aa%d8%b1-%d9%85%d8%af%d9%84-kbg-select/",
+      "slug": "%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d9%85%d9%88%da%a9%d8%a7%d9%85%d8%a7%d8%b3%d8%aa%d8%b1-%d9%85%d8%af%d9%84-kbg-select",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "لولر بمبر مدل Astra",
+      "url": "https://asiricompany.ir/product/%da%86%d8%a7%db%8c-%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-%d9%85%d8%b1%d8%a7%da%a9%d8%b4%db%8c-%db%b5-%d9%82%d9%88%d8%b1%db%8c-%da%af%d8%a7%d8%b2%db%8c-%d9%88-%d8%a8%d8%b1%d9%82%db%8c/",
+      "slug": "%da%86%d8%a7%db%8c-%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-%d9%85%d8%b1%d8%a7%da%a9%d8%b4%db%8c-%db%b5-%d9%82%d9%88%d8%b1%db%8c-%da%af%d8%a7%d8%b2%db%8c-%d9%88-%d8%a8%d8%b1%d9%82%db%8c",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "ترازو تانیتا مدل KW-211",
+      "url": "https://asiricompany.ir/product/%d8%aa%d8%b1%d8%a7%d8%b2%d9%88-%d8%aa%d8%a7%d9%86%db%8c%d8%aa%d8%a7-%d9%85%d8%af%d9%84-kw-211/",
+      "slug": "%d8%aa%d8%b1%d8%a7%d8%b2%d9%88-%d8%aa%d8%a7%d9%86%db%8c%d8%aa%d8%a7-%d9%85%d8%af%d9%84-kw-211",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "ناک باکس کشویی مارال",
+      "url": "https://asiricompany.ir/product/%da%a9%d9%be%d8%b3%d9%88%d9%84-%d9%82%d9%87%d9%88%d9%87-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b1%d8%a8%d8%a7%da%a9%d8%b3-pike-place-roast-%d8%a8%d8%b3%d8%aa%d9%87-%db%b7%db%b2-%d8%b9%d8%af%d8%af%db%8c/",
+      "slug": "%da%a9%d9%be%d8%b3%d9%88%d9%84-%d9%82%d9%87%d9%88%d9%87-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b1%d8%a8%d8%a7%da%a9%d8%b3-pike-place-roast-%d8%a8%d8%b3%d8%aa%d9%87-%db%b7%db%b2-%d8%b9%d8%af%d8%af%db%8c",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "بسکت پرتافیلتر 58 میلی متر بمبر مدل FB5629",
+      "url": "https://asiricompany.ir/product/%d9%82%d9%87%d9%88%d9%87-%d9%85%d9%88%d9%84%db%8c%d9%86%d8%a7%d8%b1%db%8c-%d8%a8%db%8c%d9%88-%d8%a7%d8%b1%da%af%d8%a7%d9%86%db%8c%da%a9-%db%b3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%db%b8%db%b0/",
+      "slug": "%d9%82%d9%87%d9%88%d9%87-%d9%85%d9%88%d9%84%db%8c%d9%86%d8%a7%d8%b1%db%8c-%d8%a8%db%8c%d9%88-%d8%a7%d8%b1%da%af%d8%a7%d9%86%db%8c%da%a9-%db%b3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%db%b8%db%b0",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "کن سیلر بطری تمام اتوماتیک بونو RY-FGJ-100D(2025)",
+      "url": "https://asiricompany.ir/product/%d9%be%d9%88%d8%af%d8%b1-%d9%82%d9%87%d9%88%d9%87-%d9%81%d9%88%d8%b1%db%8c-%d8%a7%da%a9%d9%88%d8%a7%d8%af%d9%88%d8%b1-%da%af%d9%84%d8%af/",
+      "slug": "%d9%be%d9%88%d8%af%d8%b1-%d9%82%d9%87%d9%88%d9%87-%d9%81%d9%88%d8%b1%db%8c-%d8%a7%da%a9%d9%88%d8%a7%d8%af%d9%88%d8%b1-%da%af%d9%84%d8%af",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "شیکر برقی نینجا مدل QB3001",
+      "url": "https://asiricompany.ir/product/%d8%b4%db%8c%da%a9%d8%b1-%d8%a8%d8%b1%d9%82%db%8c-%d9%86%db%8c%d9%86%d8%ac%d8%a7-%d9%85%d8%af%d9%84-qb3001/",
+      "slug": "%d8%b4%db%8c%da%a9%d8%b1-%d8%a8%d8%b1%d9%82%db%8c-%d9%86%db%8c%d9%86%d8%ac%d8%a7-%d9%85%d8%af%d9%84-qb3001",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "شیکر تک لیوان",
+      "url": "https://asiricompany.ir/product/%d8%b4%db%8c%da%a9%d8%b1-%d8%aa%da%a9-%d9%84%db%8c%d9%88%d8%a7%d9%86/",
+      "slug": "%d8%b4%db%8c%da%a9%d8%b1-%d8%aa%da%a9-%d9%84%db%8c%d9%88%d8%a7%d9%86",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "بلندر نینجا مدل C3",
+      "url": "https://asiricompany.ir/product/%d9%85%d8%ae%d9%84%d9%88%d8%b7-%da%a9%d9%86-%d9%86%db%8c%d9%86%d8%ac%d8%a7-%d9%85%d8%af%d9%84-c3/",
+      "slug": "%d9%85%d8%ae%d9%84%d9%88%d8%b7-%da%a9%d9%86-%d9%86%db%8c%d9%86%d8%ac%d8%a7-%d9%85%d8%af%d9%84-c3",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "پرتافیلتر نورمکور مدل Slim",
+      "url": "https://asiricompany.ir/product/%d9%be%d8%b1%d8%aa%d8%a7%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d9%86%d9%88%d8%b1%d9%85%da%a9%d9%88%d8%b1-%d9%85%d8%af%d9%84-slim/",
+      "slug": "%d9%be%d8%b1%d8%aa%d8%a7%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d9%86%d9%88%d8%b1%d9%85%da%a9%d9%88%d8%b1-%d9%85%d8%af%d9%84-slim",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "پیچر آداکرو مدل Spaceman 3.0",
+      "url": "https://asiricompany.ir/product/%d9%be%db%8c%da%86%d8%b1-%d8%a2%d8%af%d8%a7%da%a9%d8%b1%d9%88-%d9%85%d8%af%d9%84-spaceman-3-0/",
+      "slug": "%d9%be%db%8c%da%86%d8%b1-%d8%a2%d8%af%d8%a7%da%a9%d8%b1%d9%88-%d9%85%d8%af%d9%84-spaceman-3-0",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "تمپر اتوماتیک کامپک مدل Cube",
+      "url": "https://asiricompany.ir/product/%d8%aa%d9%85%d9%be%d8%b1-%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%aa%db%8c%da%a9-%da%a9%d8%a7%d9%85%d9%be%da%a9-%d9%85%d8%af%d9%84-cube/",
+      "slug": "%d8%aa%d9%85%d9%be%d8%b1-%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%aa%db%8c%da%a9-%da%a9%d8%a7%d9%85%d9%be%da%a9-%d9%85%d8%af%d9%84-cube",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "اسپرسوساز تمام اتوماتیک فیلیپس مدل EP5547",
+      "url": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a8%d8%b3%d8%aa%d9%86%db%8c-%d8%b3%d8%a7%d8%b2-%d8%b3%d9%87-%d8%b7%d8%b9%d9%85-%d9%87%d8%af%db%8c%da%a9%d9%88/",
+      "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a8%d8%b3%d8%aa%d9%86%db%8c-%d8%b3%d8%a7%d8%b2-%d8%b3%d9%87-%d8%b7%d8%b9%d9%85-%d9%87%d8%af%db%8c%da%a9%d9%88",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "آبمیوه گیری سیدو مدل ES900",
+      "url": "https://asiricompany.ir/product/%d9%85%d8%ae%d9%84%d9%88%d8%b7-%da%a9%d9%86-%d8%a8%d8%a7%d8%b1%db%8c%d8%aa%d9%88%d9%86/",
+      "slug": "%d9%85%d8%ae%d9%84%d9%88%d8%b7-%da%a9%d9%86-%d8%a8%d8%a7%d8%b1%db%8c%d8%aa%d9%88%d9%86",
+      "date": "2026-12-02T19:05:21"
+    },
+    {
+      "title": "آب پرتقال گیری استار Star مدل نارنجی",
+      "url": "https://asiricompany.ir/product/%d8%a2%d8%a8-%d9%be%d8%b1%d8%aa%d9%82%d8%a7%d9%84-%da%af%db%8c%d8%b1%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b1-%d9%85%d8%af%d9%84-%d9%86%d8%a7%d8%b1%d9%86%d8%ac%db%8c/",
+      "slug": "%d8%a2%d8%a8-%d9%be%d8%b1%d8%aa%d9%82%d8%a7%d9%84-%da%af%db%8c%d8%b1%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b1-%d9%85%d8%af%d9%84-%d9%86%d8%a7%d8%b1%d9%86%d8%ac%db%8c",
+      "date": "2026-12-02T19:05:20"
+    },
+    {
+      "title": "دستگاه قهوه ساز کپسولی لپرسو Lepresso",
+      "url": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%da%a9%d9%be%d8%b3%d9%88%d9%84%db%8c-%d9%84%d9%be%d8%b1%d8%b3%d9%88-%d9%86%d8%b3%d9%be%d8%b1%d8%b3%d9%88/",
+      "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%da%a9%d9%be%d8%b3%d9%88%d9%84%db%8c-%d9%84%d9%be%d8%b1%d8%b3%d9%88-%d9%86%d8%b3%d9%be%d8%b1%d8%b3%d9%88",
+      "date": "2026-12-02T19:05:20"
+    },
+    {
+      "title": "قهوه ساز ترک آرچلیک مدل TKM 9961",
+      "url": "https://asiricompany.ir/product/%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d8%aa%d8%b1%da%a9-%d8%a2%d8%b1%da%86%d9%84%db%8c%da%a9-%d9%85%d8%af%d9%84-tkm-9961/",
+      "slug": "%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d8%aa%d8%b1%da%a9-%d8%a2%d8%b1%da%86%d9%84%db%8c%da%a9-%d9%85%d8%af%d9%84-tkm-9961",
+      "date": "2026-12-02T19:05:20"
+    },
+    {
+      "title": "دستگاه قهوه ساز کرتیس مدل Gold Cup",
+      "url": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%da%a9%d8%b1%d8%aa%db%8c%d8%b3-%d9%85%d8%af%d9%84-gold-cup/",
+      "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%da%a9%d8%b1%d8%aa%db%8c%d8%b3-%d9%85%d8%af%d9%84-gold-cup",
+      "date": "2026-12-02T19:05:20"
+    },
+    {
+      "title": "بویلر آب جوش مارکو Marco مدل UC3",
+      "url": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d9%85%d8%a7%d8%b1%da%a9%d9%88-%d9%85%d8%af%d9%84-uc3/",
+      "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d9%85%d8%a7%d8%b1%da%a9%d9%88-%d9%85%d8%af%d9%84-uc3",
+      "date": "2026-12-02T19:05:20"
+    },
+    {
+      "title": "آسیاب صنعتی توس شکن مدل PM30",
+      "url": "https://asiricompany.ir/product/%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-%d8%aa%d9%88%d8%b3-%d8%b4%da%a9%d9%86-%d9%85%d8%af%d9%84-pm30/",
+      "slug": "%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-%d8%aa%d9%88%d8%b3-%d8%b4%da%a9%d9%86-%d9%85%d8%af%d9%84-pm30",
+      "date": "2026-12-02T19:05:20"
+    },
+    {
+      "title": "آسیاب قهوه مازر مدل Robur S",
+      "url": "https://asiricompany.ir/product/%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d9%82%d9%87%d9%88%d9%87-%d9%85%d8%a7%d8%b2%d8%b1-%d9%85%d8%af%d9%84-robur-s/",
+      "slug": "%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d9%82%d9%87%d9%88%d9%87-%d9%85%d8%a7%d8%b2%d8%b1-%d9%85%d8%af%d9%84-robur-s",
+      "date": "2026-12-02T19:05:20"
+    },
+    {
+      "title": "دستگاه اسپرسوساز کیس وندر مدل Spirit سه گروپ",
+      "url": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%da%a9%db%8c%d8%b2-%d9%88%d9%86-%d8%af%d8%b1-%d9%88%d8%b3%d8%aa%d9%86-%d9%85%d8%af%d9%84-spirit-%d8%b3%d9%87/",
+      "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%da%a9%db%8c%d8%b2-%d9%88%d9%86-%d8%af%d8%b1-%d9%88%d8%b3%d8%aa%d9%86-%d9%85%d8%af%d9%84-spirit-%d8%b3%d9%87",
+      "date": "2026-12-02T19:05:20"
+    },
+    {
+      "title": "فر پیتزا برقی اتومات دیجیتال به همراه پایه SGS مدل PZ-10575DE",
+      "url": "https://asiricompany.ir/product/%d8%b1%d8%b3%d8%aa%d8%b1-%d9%82%d9%87%d9%88%d9%87-%d8%a8%d8%b3%da%a9%d8%a7-%d9%85%d8%af%d9%84-bsc-240/",
+      "slug": "%d8%b1%d8%b3%d8%aa%d8%b1-%d9%82%d9%87%d9%88%d9%87-%d8%a8%d8%b3%da%a9%d8%a7-%d9%85%d8%af%d9%84-bsc-240",
+      "date": "2026-12-02T19:05:20"
+    },
+    {
+      "title": "دستگاه اسپرسوساز Meraki (کپی)",
+      "url": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c-3/",
+      "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c-3",
+      "date": "2026-10-25T15:13:23"
+    },
+    {
+      "title": "دستگاه اسپرسوساز Meraki (کپی)",
+      "url": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c-2/",
+      "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c-2",
+      "date": "2026-10-25T15:13:23"
+    },
+    {
+      "title": "دستگاه اسپرسوساز Meraki (کپی)",
+      "url": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c/",
+      "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c",
+      "date": "2026-10-25T15:13:22"
+    },
+    {
+      "title": "دستگاه اسپرسوساز Meraki",
+      "url": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki/",
+      "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki",
+      "date": "2026-10-25T15:11:32"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://asiricompany.ir/wp-json/wp/v2/posts?per_page=100&_fields=link,date,slug,title",
+      "error": "'posts'"
+    }
+  ]
+}\n
