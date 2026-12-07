@@ -44,7 +44,7 @@ for sitemap_url in (BASE + "/wp-sitemap.xml", BASE + "/sitemap_index.xml", BASE 
         result["errors"].append({"url": sitemap_url, "error": str(exc)[:240]})
 
 # Read public WordPress REST API collections when enabled.
-for collection, target in (("pages", "pages"), ("posts", "posts"), ("products", "products")):
+for collection, target in (("pages", "pages"), ("posts", "posts"), ("product", "products")):
     endpoint = f"{BASE}/wp-json/wp/v2/{collection}?per_page=100&_fields=link,date,slug,title"
     try:
         payload = json.loads(get(endpoint))
