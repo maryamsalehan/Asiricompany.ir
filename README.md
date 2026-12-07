@@ -1,4 +1,4 @@
-# ASIRI Trading
+# ASIRI company
 
 ### Premium Coffee Shop Equipment & Solutions
 
