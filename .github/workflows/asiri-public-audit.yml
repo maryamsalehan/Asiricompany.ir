@@ -1,0 +1,33 @@
+name: ASIRI public website audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect public website metadata
+        run: python scripts/public_audit.py
+      - name: Commit audit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/public-site-audit.json
+          if git diff --cached --quiet; then
+            echo "No public-site changes to commit."
+          else
+            git commit -m "Update public ASIRI website audit"
+            git push
+          fi
