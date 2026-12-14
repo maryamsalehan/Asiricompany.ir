@@ -1,0 +1,384 @@
+{
+  "site": "https://asiricompany.ir",
+  "checked_at_utc": "2026-12-14T07:23:31.511407+00:00",
+  "sitemap_urls": [
+    "https://asiricompany.ir/wp-sitemap-posts-post-1.xml",
+    "https://asiricompany.ir/wp-sitemap-posts-page-1.xml",
+    "https://asiricompany.ir/wp-sitemap-posts-product-1.xml",
+    "https://asiricompany.ir/wp-sitemap-taxonomies-category-1.xml",
+    "https://asiricompany.ir/wp-sitemap-taxonomies-product_brand-1.xml",
+    "https://asiricompany.ir/wp-sitemap-taxonomies-product_cat-1.xml",
+    "https://asiricompany.ir/wp-sitemap-users-1.xml"
+  ],
+  "wordpress_public_content": {
+    "pages": [
+      {
+        "id": 426,
+        "url": "https://asiricompany.ir/login/",
+        "slug": "login",
+        "date": "2026-11-29T16:39:35",
+        "modified": "2026-12-08T16:11:44",
+        "title": "login"
+      },
+      {
+        "id": 259,
+        "url": "https://asiricompany.ir/cantectus/",
+        "slug": "cantectus",
+        "date": "2026-11-16T10:50:20",
+        "modified": "2026-12-01T15:53:23",
+        "title": "تماس با ما"
+      },
+      {
+        "id": 72,
+        "url": "https://asiricompany.ir/my-account/",
+        "slug": "my-account",
+        "date": "2026-10-25T14:40:25",
+        "modified": "2026-12-07T17:17:43",
+        "title": "حساب کاربری من"
+      },
+      {
+        "id": 71,
+        "url": "https://asiricompany.ir/checkout/",
+        "slug": "checkout",
+        "date": "2026-10-25T14:40:25",
+        "modified": "2026-10-25T14:40:25",
+        "title": "پرداخت"
+      },
+      {
+        "id": 70,
+        "url": "https://asiricompany.ir/cart/",
+        "slug": "cart",
+        "date": "2026-10-25T14:40:25",
+        "modified": "2026-12-03T12:56:37",
+        "title": "سبد خرید"
+      },
+      {
+        "id": 69,
+        "url": "https://asiricompany.ir/shop/",
+        "slug": "shop",
+        "date": "2026-10-25T14:40:25",
+        "modified": "2026-10-25T14:40:25",
+        "title": "فروشگاه"
+      },
+      {
+        "id": 49,
+        "url": "https://asiricompany.ir/",
+        "slug": "%d8%b5%d9%81%d8%ad%d9%87-%d9%86%d8%ae%d8%b3%d8%aa",
+        "date": "2026-10-25T11:45:29",
+        "modified": "2026-12-03T15:36:08",
+        "title": "صفحه نخست"
+      },
+      {
+        "id": 45,
+        "url": "https://asiricompany.ir/abut-us/",
+        "slug": "abut-us",
+        "date": "2026-10-25T11:45:07",
+        "modified": "2026-11-30T19:08:40",
+        "title": "درباره ما"
+      },
+      {
+        "id": 46,
+        "url": "https://asiricompany.ir/%d8%b3%d9%88%d8%a7%d9%84%d8%a7%d8%aa-%d9%85%d8%aa%d8%af%d9%88%d8%a7%d9%84/",
+        "slug": "%d8%b3%d9%88%d8%a7%d9%84%d8%a7%d8%aa-%d9%85%d8%aa%d8%af%d9%88%d8%a7%d9%84",
+        "date": "2026-10-25T11:45:04",
+        "modified": "2026-11-17T12:03:41",
+        "title": "سوالات متدوال"
+      },
+      {
+        "id": 20,
+        "url": "https://asiricompany.ir/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7/",
+        "slug": "%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7",
+        "date": "2026-10-24T14:17:32",
+        "modified": "2026-11-14T10:46:31",
+        "title": "درباره ما"
+      },
+      {
+        "id": 2,
+        "url": "https://asiricompany.ir/برگه-نمونه/",
+        "slug": "برگه-نمونه",
+        "date": "2026-10-24T10:02:39",
+        "modified": "2026-10-24T10:02:39",
+        "title": "برگه نمونه"
+      }
+    ],
+    "posts": [
+      {
+        "id": 443,
+        "url": "https://asiricompany.ir/%d8%a7%d8%b5%d9%88%d9%84-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d9%88-%d8%a7%d9%81%d8%b2%d8%a7%db%8c%d8%b4-%d8%b9%d9%85%d8%b1-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3/",
+        "slug": "%d8%a7%d8%b5%d9%88%d9%84-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d9%88-%d8%a7%d9%81%d8%b2%d8%a7%db%8c%d8%b4-%d8%b9%d9%85%d8%b1-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3",
+        "date": "2026-11-30T13:01:22",
+        "modified": "2026-11-30T13:12:04",
+        "title": "اصول نگهداری و افزایش عمر دستگاه اسپرسوساز"
+      },
+      {
+        "id": 441,
+        "url": "https://asiricompany.ir/%d8%a8%d8%b1%d8%a7%db%8c-%d8%b1%d8%a7%d9%87%d8%a7%d9%86%d8%af%d8%a7%d8%b2%db%8c-%da%a9%d8%a7%d9%81%d9%87-%d8%a8%d9%87-%da%86%d9%87-%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa%db%8c-%d9%86/",
+        "slug": "%d8%a8%d8%b1%d8%a7%db%8c-%d8%b1%d8%a7%d9%87%d8%a7%d9%86%d8%af%d8%a7%d8%b2%db%8c-%da%a9%d8%a7%d9%81%d9%87-%d8%a8%d9%87-%da%86%d9%87-%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa%db%8c-%d9%86",
+        "date": "2026-11-30T13:00:48",
+        "modified": "2026-11-30T13:11:17",
+        "title": "برای راه‌اندازی کافه به چه تجهیزاتی نیاز داریم؟"
+      },
+      {
+        "id": 442,
+        "url": "https://asiricompany.ir/%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d9%82%d9%87%d9%88%d9%87-%d8%ad%d8%b1%d9%81%d9%87%d8%a7%db%8c/",
+        "slug": "%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d9%82%d9%87%d9%88%d9%87-%d8%ad%d8%b1%d9%81%d9%87%d8%a7%db%8c",
+        "date": "2026-11-30T13:00:33",
+        "modified": "2026-11-30T13:10:10",
+        "title": "راهنمای انتخاب آسیاب قهوه حرفه‌ای"
+      },
+      {
+        "id": 440,
+        "url": "https://asiricompany.ir/%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%ae%d8%b1%db%8c%d8%af-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c/",
+        "slug": "%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%ae%d8%b1%db%8c%d8%af-%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c",
+        "date": "2026-11-30T12:58:37",
+        "modified": "2026-11-30T13:09:30",
+        "title": "راهنمای خرید دستگاه اسپرسوساز صنعتی"
+      }
+    ],
+    "products": [
+      {
+        "id": 599,
+        "name": "فانل بمبر مدل DR5345B",
+        "slug": "%d9%82%d8%b7%d8%b9%d9%87-%db%8c%d8%af%da%a9%db%8c-%d8%af%db%8c%d8%b3%d9%be%d9%86%d8%b3%d8%b1-%d8%aa%d8%b1%d9%88",
+        "permalink": "https://asiricompany.ir/product/%d9%82%d8%b7%d8%b9%d9%87-%db%8c%d8%af%da%a9%db%8c-%d8%af%db%8c%d8%b3%d9%be%d9%86%d8%b3%d8%b1-%d8%aa%d8%b1%d9%88/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">7.900.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 598,
+        "name": "آسیاب قهوه فروشگاهی Compak مدل R120",
+        "slug": "%d9%85%d8%a7%da%af-%d9%87%d9%85%d8%b2%d9%86-%d9%85%d8%ba%d9%86%d8%a7%d8%b7%db%8c%d8%b3%db%8c-%d9%84%d9%be%d8%b1%d8%b3%d9%88-%d9%85%d8%af%d9%84-lpcffm0018",
+        "permalink": "https://asiricompany.ir/product/%d9%85%d8%a7%da%af-%d9%87%d9%85%d8%b2%d9%86-%d9%85%d8%ba%d9%86%d8%a7%d8%b7%db%8c%d8%b3%db%8c-%d9%84%d9%be%d8%b1%d8%b3%d9%88-%d9%85%d8%af%d9%84-lpcffm0018/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">1.605.000.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 597,
+        "name": "شیر داغ کن براس مدل SCRIOCCO",
+        "slug": "%d9%85%d9%88%da%a9%d8%a7%d9%be%d8%a7%d8%aa-%da%a9%d8%a7%d9%81%d9%87-%d9%88%d8%b1%d9%86%d8%a7%d9%86%d9%88-%d9%85%d8%af%d9%84-1882",
+        "permalink": "https://asiricompany.ir/product/%d9%85%d9%88%da%a9%d8%a7%d9%be%d8%a7%d8%aa-%da%a9%d8%a7%d9%81%d9%87-%d9%88%d8%b1%d9%86%d8%a7%d9%86%d9%88-%d9%85%d8%af%d9%84-1882/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">229.100.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 596,
+        "name": "ست بار سرد موتا پاریس ۸ تکه",
+        "slug": "%d8%b3%d8%aa-%d8%a8%d8%a7%d8%b1-%d8%b3%d8%b1%d8%af-%d9%85%d9%88%d8%aa%d8%a7-%d9%be%d8%a7%d8%b1%db%8c%d8%b3-%db%b8-%d8%aa%da%a9%d9%87",
+        "permalink": "https://asiricompany.ir/product/%d8%b3%d8%aa-%d8%a8%d8%a7%d8%b1-%d8%b3%d8%b1%d8%af-%d9%85%d9%88%d8%aa%d8%a7-%d9%be%d8%a7%d8%b1%db%8c%d8%b3-%db%b8-%d8%aa%da%a9%d9%87/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">22.220.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 595,
+        "name": "یخساز صنعتی ITV ظرفیت ۶۰ کیلوگرم",
+        "slug": "%db%8c%d8%ae%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-itv-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%db%b6%db%b0-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85",
+        "permalink": "https://asiricompany.ir/product/%db%8c%d8%ae%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-itv-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%db%b6%db%b0-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">603.570.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 594,
+        "name": "اسپرسوساز مینی مسافرتی شارژی",
+        "slug": "%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%d9%85%db%8c%d9%86%db%8c-%d9%85%d8%b3%d8%a7%d9%81%d8%b1%d8%aa%db%8c-%d8%b4%d8%a7%d8%b1%da%98%db%8c",
+        "permalink": "https://asiricompany.ir/product/%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%d9%85%db%8c%d9%86%db%8c-%d9%85%d8%b3%d8%a7%d9%81%d8%b1%d8%aa%db%8c-%d8%b4%d8%a7%d8%b1%da%98%db%8c/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">5.400.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 593,
+        "name": "مینی پرسو تریم مدل HS-8201",
+        "slug": "%d9%85%db%8c%d9%86%db%8c-%d9%be%d8%b1%d8%b3%d9%88-%d8%aa%d8%b1%db%8c%d9%85-%d9%85%d8%af%d9%84-hs-8201",
+        "permalink": "https://asiricompany.ir/product/%d9%85%db%8c%d9%86%db%8c-%d9%be%d8%b1%d8%b3%d9%88-%d8%aa%d8%b1%db%8c%d9%85-%d9%85%d8%af%d9%84-hs-8201/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">6.800.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 592,
+        "name": "قهوه ساز موکاماستر مدل KBG Select",
+        "slug": "%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d9%85%d9%88%da%a9%d8%a7%d9%85%d8%a7%d8%b3%d8%aa%d8%b1-%d9%85%d8%af%d9%84-kbg-select",
+        "permalink": "https://asiricompany.ir/product/%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d9%85%d9%88%da%a9%d8%a7%d9%85%d8%a7%d8%b3%d8%aa%d8%b1-%d9%85%d8%af%d9%84-kbg-select/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">129.000.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 591,
+        "name": "لولر بمبر مدل Astra",
+        "slug": "%da%86%d8%a7%db%8c-%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-%d9%85%d8%b1%d8%a7%da%a9%d8%b4%db%8c-%db%b5-%d9%82%d9%88%d8%b1%db%8c-%da%af%d8%a7%d8%b2%db%8c-%d9%88-%d8%a8%d8%b1%d9%82%db%8c",
+        "permalink": "https://asiricompany.ir/product/%da%86%d8%a7%db%8c-%d8%b3%d8%a7%d8%b2-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-%d9%85%d8%b1%d8%a7%da%a9%d8%b4%db%8c-%db%b5-%d9%82%d9%88%d8%b1%db%8c-%da%af%d8%a7%d8%b2%db%8c-%d9%88-%d8%a8%d8%b1%d9%82%db%8c/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">18.540.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 590,
+        "name": "ترازو تانیتا مدل KW-211",
+        "slug": "%d8%aa%d8%b1%d8%a7%d8%b2%d9%88-%d8%aa%d8%a7%d9%86%db%8c%d8%aa%d8%a7-%d9%85%d8%af%d9%84-kw-211",
+        "permalink": "https://asiricompany.ir/product/%d8%aa%d8%b1%d8%a7%d8%b2%d9%88-%d8%aa%d8%a7%d9%86%db%8c%d8%aa%d8%a7-%d9%85%d8%af%d9%84-kw-211/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">36.000.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 589,
+        "name": "ناک باکس کشویی مارال",
+        "slug": "%da%a9%d9%be%d8%b3%d9%88%d9%84-%d9%82%d9%87%d9%88%d9%87-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b1%d8%a8%d8%a7%da%a9%d8%b3-pike-place-roast-%d8%a8%d8%b3%d8%aa%d9%87-%db%b7%db%b2-%d8%b9%d8%af%d8%af%db%8c",
+        "permalink": "https://asiricompany.ir/product/%da%a9%d9%be%d8%b3%d9%88%d9%84-%d9%82%d9%87%d9%88%d9%87-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b1%d8%a8%d8%a7%da%a9%d8%b3-pike-place-roast-%d8%a8%d8%b3%d8%aa%d9%87-%db%b7%db%b2-%d8%b9%d8%af%d8%af%db%8c/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">11.300.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 588,
+        "name": "بسکت پرتافیلتر 58 میلی متر بمبر مدل FB5629",
+        "slug": "%d9%82%d9%87%d9%88%d9%87-%d9%85%d9%88%d9%84%db%8c%d9%86%d8%a7%d8%b1%db%8c-%d8%a8%db%8c%d9%88-%d8%a7%d8%b1%da%af%d8%a7%d9%86%db%8c%da%a9-%db%b3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%db%b8%db%b0",
+        "permalink": "https://asiricompany.ir/product/%d9%82%d9%87%d9%88%d9%87-%d9%85%d9%88%d9%84%db%8c%d9%86%d8%a7%d8%b1%db%8c-%d8%a8%db%8c%d9%88-%d8%a7%d8%b1%da%af%d8%a7%d9%86%db%8c%da%a9-%db%b3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%db%b8%db%b0/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">7.250.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 587,
+        "name": "کن سیلر بطری تمام اتوماتیک بونو RY-FGJ-100D(2025)",
+        "slug": "%d9%be%d9%88%d8%af%d8%b1-%d9%82%d9%87%d9%88%d9%87-%d9%81%d9%88%d8%b1%db%8c-%d8%a7%da%a9%d9%88%d8%a7%d8%af%d9%88%d8%b1-%da%af%d9%84%d8%af",
+        "permalink": "https://asiricompany.ir/product/%d9%be%d9%88%d8%af%d8%b1-%d9%82%d9%87%d9%88%d9%87-%d9%81%d9%88%d8%b1%db%8c-%d8%a7%da%a9%d9%88%d8%a7%d8%af%d9%88%d8%b1-%da%af%d9%84%d8%af/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">5.580.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 586,
+        "name": "شیکر برقی نینجا مدل QB3001",
+        "slug": "%d8%b4%db%8c%da%a9%d8%b1-%d8%a8%d8%b1%d9%82%db%8c-%d9%86%db%8c%d9%86%d8%ac%d8%a7-%d9%85%d8%af%d9%84-qb3001",
+        "permalink": "https://asiricompany.ir/product/%d8%b4%db%8c%da%a9%d8%b1-%d8%a8%d8%b1%d9%82%db%8c-%d9%86%db%8c%d9%86%d8%ac%d8%a7-%d9%85%d8%af%d9%84-qb3001/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">40.740.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 585,
+        "name": "شیکر تک لیوان",
+        "slug": "%d8%b4%db%8c%da%a9%d8%b1-%d8%aa%da%a9-%d9%84%db%8c%d9%88%d8%a7%d9%86",
+        "permalink": "https://asiricompany.ir/product/%d8%b4%db%8c%da%a9%d8%b1-%d8%aa%da%a9-%d9%84%db%8c%d9%88%d8%a7%d9%86/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">33.480.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 584,
+        "name": "بلندر نینجا مدل C3",
+        "slug": "%d9%85%d8%ae%d9%84%d9%88%d8%b7-%da%a9%d9%86-%d9%86%db%8c%d9%86%d8%ac%d8%a7-%d9%85%d8%af%d9%84-c3",
+        "permalink": "https://asiricompany.ir/product/%d9%85%d8%ae%d9%84%d9%88%d8%b7-%da%a9%d9%86-%d9%86%db%8c%d9%86%d8%ac%d8%a7-%d9%85%d8%af%d9%84-c3/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">50.500.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 583,
+        "name": "پرتافیلتر نورمکور مدل Slim",
+        "slug": "%d9%be%d8%b1%d8%aa%d8%a7%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d9%86%d9%88%d8%b1%d9%85%da%a9%d9%88%d8%b1-%d9%85%d8%af%d9%84-slim",
+        "permalink": "https://asiricompany.ir/product/%d9%be%d8%b1%d8%aa%d8%a7%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d9%86%d9%88%d8%b1%d9%85%da%a9%d9%88%d8%b1-%d9%85%d8%af%d9%84-slim/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">30.660.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 582,
+        "name": "پیچر آداکرو مدل Spaceman 3.0",
+        "slug": "%d9%be%db%8c%da%86%d8%b1-%d8%a2%d8%af%d8%a7%da%a9%d8%b1%d9%88-%d9%85%d8%af%d9%84-spaceman-3-0",
+        "permalink": "https://asiricompany.ir/product/%d9%be%db%8c%da%86%d8%b1-%d8%a2%d8%af%d8%a7%da%a9%d8%b1%d9%88-%d9%85%d8%af%d9%84-spaceman-3-0/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">38.060.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 581,
+        "name": "تمپر اتوماتیک کامپک مدل Cube",
+        "slug": "%d8%aa%d9%85%d9%be%d8%b1-%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%aa%db%8c%da%a9-%da%a9%d8%a7%d9%85%d9%be%da%a9-%d9%85%d8%af%d9%84-cube",
+        "permalink": "https://asiricompany.ir/product/%d8%aa%d9%85%d9%be%d8%b1-%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%aa%db%8c%da%a9-%da%a9%d8%a7%d9%85%d9%be%da%a9-%d9%85%d8%af%d9%84-cube/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">347.500.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 580,
+        "name": "اسپرسوساز تمام اتوماتیک فیلیپس مدل EP5547",
+        "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a8%d8%b3%d8%aa%d9%86%db%8c-%d8%b3%d8%a7%d8%b2-%d8%b3%d9%87-%d8%b7%d8%b9%d9%85-%d9%87%d8%af%db%8c%da%a9%d9%88",
+        "permalink": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a8%d8%b3%d8%aa%d9%86%db%8c-%d8%b3%d8%a7%d8%b2-%d8%b3%d9%87-%d8%b7%d8%b9%d9%85-%d9%87%d8%af%db%8c%da%a9%d9%88/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">226.900.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 579,
+        "name": "آبمیوه گیری سیدو مدل ES900",
+        "slug": "%d9%85%d8%ae%d9%84%d9%88%d8%b7-%da%a9%d9%86-%d8%a8%d8%a7%d8%b1%db%8c%d8%aa%d9%88%d9%86",
+        "permalink": "https://asiricompany.ir/product/%d9%85%d8%ae%d9%84%d9%88%d8%b7-%da%a9%d9%86-%d8%a8%d8%a7%d8%b1%db%8c%d8%aa%d9%88%d9%86/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">660.900.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 578,
+        "name": "آب پرتقال گیری استار Star مدل نارنجی",
+        "slug": "%d8%a2%d8%a8-%d9%be%d8%b1%d8%aa%d9%82%d8%a7%d9%84-%da%af%db%8c%d8%b1%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b1-%d9%85%d8%af%d9%84-%d9%86%d8%a7%d8%b1%d9%86%d8%ac%db%8c",
+        "permalink": "https://asiricompany.ir/product/%d8%a2%d8%a8-%d9%be%d8%b1%d8%aa%d9%82%d8%a7%d9%84-%da%af%db%8c%d8%b1%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d8%b1-%d9%85%d8%af%d9%84-%d9%86%d8%a7%d8%b1%d9%86%d8%ac%db%8c/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">329.980.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 577,
+        "name": "دستگاه قهوه ساز کپسولی لپرسو Lepresso",
+        "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%da%a9%d9%be%d8%b3%d9%88%d9%84%db%8c-%d9%84%d9%be%d8%b1%d8%b3%d9%88-%d9%86%d8%b3%d9%be%d8%b1%d8%b3%d9%88",
+        "permalink": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%da%a9%d9%be%d8%b3%d9%88%d9%84%db%8c-%d9%84%d9%be%d8%b1%d8%b3%d9%88-%d9%86%d8%b3%d9%be%d8%b1%d8%b3%d9%88/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">42.010.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 576,
+        "name": "قهوه ساز ترک آرچلیک مدل TKM 9961",
+        "slug": "%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d8%aa%d8%b1%da%a9-%d8%a2%d8%b1%da%86%d9%84%db%8c%da%a9-%d9%85%d8%af%d9%84-tkm-9961",
+        "permalink": "https://asiricompany.ir/product/%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d8%aa%d8%b1%da%a9-%d8%a2%d8%b1%da%86%d9%84%db%8c%da%a9-%d9%85%d8%af%d9%84-tkm-9961/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">150.330.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 575,
+        "name": "دستگاه قهوه ساز کرتیس مدل Gold Cup",
+        "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%da%a9%d8%b1%d8%aa%db%8c%d8%b3-%d9%85%d8%af%d9%84-gold-cup",
+        "permalink": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%da%a9%d8%b1%d8%aa%db%8c%d8%b3-%d9%85%d8%af%d9%84-gold-cup/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">1.488.500.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 574,
+        "name": "بویلر آب جوش مارکو Marco مدل UC3",
+        "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d9%85%d8%a7%d8%b1%da%a9%d9%88-%d9%85%d8%af%d9%84-uc3",
+        "permalink": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d9%82%d9%87%d9%88%d9%87-%d8%b3%d8%a7%d8%b2-%d9%85%d8%a7%d8%b1%da%a9%d9%88-%d9%85%d8%af%d9%84-uc3/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">421.400.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 573,
+        "name": "آسیاب صنعتی توس شکن مدل PM30",
+        "slug": "%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-%d8%aa%d9%88%d8%b3-%d8%b4%da%a9%d9%86-%d9%85%d8%af%d9%84-pm30",
+        "permalink": "https://asiricompany.ir/product/%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-%d8%aa%d9%88%d8%b3-%d8%b4%da%a9%d9%86-%d9%85%d8%af%d9%84-pm30/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">3.290.000.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 572,
+        "name": "آسیاب قهوه مازر مدل Robur S",
+        "slug": "%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d9%82%d9%87%d9%88%d9%87-%d9%85%d8%a7%d8%b2%d8%b1-%d9%85%d8%af%d9%84-robur-s",
+        "permalink": "https://asiricompany.ir/product/%d8%a2%d8%b3%db%8c%d8%a7%d8%a8-%d9%82%d9%87%d9%88%d9%87-%d9%85%d8%a7%d8%b2%d8%b1-%d9%85%d8%af%d9%84-robur-s/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">1.138.900.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 571,
+        "name": "دستگاه اسپرسوساز کیس وندر مدل Spirit سه گروپ",
+        "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%da%a9%db%8c%d8%b2-%d9%88%d9%86-%d8%af%d8%b1-%d9%88%d8%b3%d8%aa%d9%86-%d9%85%d8%af%d9%84-spirit-%d8%b3%d9%87",
+        "permalink": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-%da%a9%db%8c%d8%b2-%d9%88%d9%86-%d8%af%d8%b1-%d9%88%d8%b3%d8%aa%d9%86-%d9%85%d8%af%d9%84-spirit-%d8%b3%d9%87/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">10.741.500.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 570,
+        "name": "فر پیتزا برقی اتومات دیجیتال به همراه پایه SGS مدل PZ-10575DE",
+        "slug": "%d8%b1%d8%b3%d8%aa%d8%b1-%d9%82%d9%87%d9%88%d9%87-%d8%a8%d8%b3%da%a9%d8%a7-%d9%85%d8%af%d9%84-bsc-240",
+        "permalink": "https://asiricompany.ir/product/%d8%b1%d8%b3%d8%aa%d8%b1-%d9%82%d9%87%d9%88%d9%87-%d8%a8%d8%b3%da%a9%d8%a7-%d9%85%d8%af%d9%84-bsc-240/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">1.720.500.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 80,
+        "name": "دستگاه اسپرسوساز Meraki (کپی)",
+        "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c-3",
+        "permalink": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c-3/",
+        "price_html": "<del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">6.500.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span></del> <span class=\"screen-reader-text\">قیمت اصلی 6.500.000&nbsp;&#x62A;&#x648;&#x645;&#x627;&#x646; بود.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">6.400.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span></ins><span class=\"screen-reader-text\">قیمت فعلی 6.400.000&nbsp;&#x62A;&#x648;&#x645;&#x627;&#x646; است.</span>"
+      },
+      {
+        "id": 79,
+        "name": "دستگاه اسپرسوساز Meraki (کپی)",
+        "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c-2",
+        "permalink": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c-2/",
+        "price_html": "<del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">6.500.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span></del> <span class=\"screen-reader-text\">قیمت اصلی 6.500.000&nbsp;&#x62A;&#x648;&#x645;&#x627;&#x646; بود.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">10.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span></ins><span class=\"screen-reader-text\">قیمت فعلی 10.000&nbsp;&#x62A;&#x648;&#x645;&#x627;&#x646; است.</span>"
+      },
+      {
+        "id": 78,
+        "name": "دستگاه اسپرسوساز Meraki (کپی)",
+        "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c",
+        "permalink": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki-%da%a9%d9%be%db%8c/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">6.500.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      },
+      {
+        "id": 74,
+        "name": "دستگاه اسپرسوساز Meraki",
+        "slug": "%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki",
+        "permalink": "https://asiricompany.ir/product/%d8%af%d8%b3%d8%aa%da%af%d8%a7%d9%87-%d8%a7%d8%b3%d9%be%d8%b1%d8%b3%d9%88%d8%b3%d8%a7%d8%b2-meraki/",
+        "price_html": "<span class=\"woocommerce-Price-amount amount\">6.500.000&nbsp;<span class=\"woocommerce-Price-currencySymbol\" dir=\"auto\">&#x62A;&#x648;&#x645;&#x627;&#x646;</span></span>"
+      }
+    ]
+  },
+  "notes": [
+    "This report contains public metadata only.",
+    "Private PHP source, admin data, customer information and credentials are not collected."
+  ],
+  "sitemap_source": "https://asiricompany.ir/wp-sitemap.xml"
+}
